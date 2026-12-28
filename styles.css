@@ -5,8 +5,8 @@ html{scroll-behavior:smooth}body{margin:0;background:#f8e9df;color:var(--ink);fo
 .invitation:before,.invitation:after{content:"";position:absolute;inset:12px;border:1px solid #d9b990;pointer-events:none;z-index:2}.invitation:after{inset:18px;border-color:#ead9c9}
 .top-ornament{display:flex;align-items:center;justify-content:center;gap:12px;padding:34px 20px 0;color:var(--gold)}.top-ornament i{height:1px;width:48px;background:var(--gold);opacity:.6}
 .hero{text-align:center;padding:38px 24px 70px;background:radial-gradient(ellipse at top,#f8e7dc 0%,#fffaf6 64%);position:relative}
-.eyebrow{font-size:10px;letter-spacing:.22em;color:var(--gold);font-weight:600;margin:0 0 15px}.odia{font-family:"Noto Sans Oriya",sans-serif;letter-spacing:.08em}.hero .odia{font-size:20px;margin-bottom:20px;color:#a8794f}
-.ganesha{font-family:Georgia,serif;color:#b58c59;font-size:36px;margin:20px auto 24px;border:1px solid #dfc6a5;border-radius:50%;width:68px;height:68px;display:grid;place-items:center;background:#fff9f1}
+.eyebrow{font-size:10px;letter-spacing:.22em;color:var(--gold);font-weight:600;margin:0 0 15px}.odia{font-family:"Noto Sans Oriya",sans-serif;letter-spacing:.08em}.hero .odia-mantra{font-size:15px;margin-bottom:8px;color:#b18a57}
+.ganesha svg{display:block}
 .intro{font-family:"Cormorant Garamond",serif;font-size:21px;margin:4px 0;color:#80685d}
 h1,h2,h3,p{margin-top:0}h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(62px,12vw,104px);line-height:.78;margin:36px 0 0;color:#986b53}h1 small{display:block;font-family:"DM Sans",sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#a88c7d;margin-top:15px}
 .weds{display:flex;align-items:center;justify-content:center;gap:18px;margin:30px auto 0;color:var(--gold)}.weds span{width:65px;height:1px;background:#d8b98e}.weds em{font:italic 25px "Cormorant Garamond",serif}
