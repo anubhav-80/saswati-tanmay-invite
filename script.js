@@ -1,4 +1,4 @@
-const weddingDate = new Date("2027-01-24T17:30:00+05:30").getTime();
+const weddingDate = new Date("2027-01-24T20:30:00+05:30").getTime();
 const fields = {days:document.getElementById("days"),hours:document.getElementById("hours"),minutes:document.getElementById("minutes"),seconds:document.getElementById("seconds")};
 function updateCountdown(){
   const distance = weddingDate - Date.now();
