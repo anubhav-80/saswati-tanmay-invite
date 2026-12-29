@@ -9,7 +9,3 @@ function updateCountdown(){
   fields.seconds.textContent = Math.floor((distance%60000)/1000);
 }
 updateCountdown(); setInterval(updateCountdown,1000);
-document.getElementById("shareBtn").addEventListener("click",async()=>{
-  const shareData={title:"Saswati Weds Tanmay",text:"You're invited to celebrate the wedding of Saswati (Lity) and Tanmay (Pinu) on 24 January 2027 in Khordha, Odisha.",url:location.href};
-  try{if(navigator.share){await navigator.share(shareData);}else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);alert("Invitation link copied!");}else{prompt("Copy your invitation link:",location.href);}}catch(e){if(e.name!=="AbortError")alert("Please copy the page URL to share this invitation.");}
-});
